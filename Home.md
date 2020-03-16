@@ -6,4 +6,4 @@ The Grun.exe tool is a command line tool that has almost the exact same function
 
 The GrunWin.exe tool is a windows gui application with all the same functionality of the Grun.exe tool plus a lot more.  This is the primary tool most windows developers will want to use to test their C# deployed Antlr4 grammar assemblies.
 
-Both tools use a common config file to determine syntax highlighting colors, graphing colors, graph throttling logic and the code editor font.  The name of this configuration file is Grun.Net.config.
+Both tools use a common config file to determine syntax highlighting colors, graphing colors, graph throttling logic and the code editor font.  The name of this [Configuration](https://github.com/wiredwiz/Grun.Net/wiki/Grun.Net.config-Details) file is Grun.Net.config.
