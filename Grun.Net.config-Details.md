@@ -1,8 +1,9 @@
 This configuration file has a number of different options broken up into 4 groups
 * Syntax Highlighting Settings
-* Text Editor Font Settings
+* Text Editor Settings
 * Graphing Color Settings
 * Graph Rendering Throttle Settings
+* Parser Message Settings
  
 ### Syntax Highlighting
 
@@ -34,15 +35,31 @@ The various settings keys are as follows:
 
 **DefaultTokenFontStyle**: The font style to use when highlighting all other tokens.
 
-### Text Editor Font Settings
+### Text Editor Settings
 
-The text editor font settings consist of two keys that determine the Font Family and Size used in the editor.  The editor component used only supports monospaced TrueType fonts.  Attempting to use a font family that is not monospaced or TrueType will result in the default font family of 'Courier New' being assigned.  Incorrectly spelling the font family name will similarly result in the default.  The font size can be a valid decimal point or integer number.
+The text editor settings consist of keys that determine the Font Family and Size used in the editor as well as color and behavior.  The editor window only supports monospaced TrueType fonts.  Attempting to use a font family that is not monospaced or TrueType will result in the default font family of 'Courier New' being assigned.  Incorrectly spelling the font family name will similarly result in the default.  The font size can be a valid decimal point or integer number.  The colors may be any valid HTML color as above.
 
 The keys are as follows:
 
 **EditorFontFamily**: The font family to use in the editor window.
 
 **EditorFontSize**: The font size to use in the editor window.
+
+**EditorTextColor**: The color to use for editor text.
+
+**EditorBackgroundColor**: The color to use for the editor background.
+
+**EditorCaretColor**: The color to use for the editor caret cursor.
+
+**EditorCurrentLineColor**: The color to use for highlighting the current line.
+
+**EditorWordWrap**: Indicates whether word wrap is turned on.
+
+**EditorWordWrapIndent**: The number of spaces word wrapped lines should be indented.
+
+**EditorAutoIndent**: Indicates whether auto-indent is turned on.
+
+**EditorAutoBrackets**: Indicates whether automatic bracket completion is turned on.
 
 ### Graphing Color Settings
 
@@ -70,3 +87,11 @@ The keys are as follows:
 **MaximumRenderShortDelay**: The maximum number of milliseconds to delay between renderings (this only applies to short throttling delays).
 
 **MinimumRenderCountToTriggerLongDelay**: The minimum number of render jobs that must stack up during a short delay, before that delay transitions into a long delay.
+
+### Parser Message Settings
+
+The parser message settings determine the font to use for displayed parser messages.  The font family can be any valid family and the font size should be a valid decimal or integer font size.
+
+**ParserMessageFontFamily** The font family to use in the parser message window.
+
+**ParserMessageFontSize**: The font size to use in the parser message window.
