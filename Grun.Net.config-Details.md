@@ -1,4 +1,4 @@
-This configuration file has a number of different options broken up into 4 groups
+This configuration file has a number of different options broken up into the following groups
 * Syntax Highlighting Settings
 * Text Editor Settings
 * Graphing Color Settings
