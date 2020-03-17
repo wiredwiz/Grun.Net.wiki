@@ -53,6 +53,8 @@ The keys are as follows:
 
 **EditorCurrentLineColor**: The color to use for highlighting the current line.
 
+**EditorLineNumberColor**: The color to use for the line number indicator.
+
 **EditorWordWrap**: Indicates whether word wrap is turned on.
 
 **EditorWordWrapIndent**: The number of spaces word wrapped lines should be indented.
