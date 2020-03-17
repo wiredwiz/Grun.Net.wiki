@@ -61,6 +61,8 @@ The keys are as follows:
 
 **EditorAutoBrackets**: Indicates whether automatic bracket completion is turned on.
 
+**EditorTabLength**: The number of spaces to convert a tab to.
+
 ### Graphing Color Settings
 
 The graphing color settings consist of keys that determine the colors to be used for each graph node.  The three colors are text color, border color and background color.  Valid values are any HTML color values as above.
