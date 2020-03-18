@@ -22,7 +22,7 @@ The supported command line option flags are as follows:
 
 **--version** = Displays version information for the tool.
 
-The GrunWin program features a robust text editor, a list of parser erorrs and tabs for display of lexer tokens, the parse tree and trace events.  The editor window supports a heuristic syntax highlighting system that will attempt to identify and color keywords, literals and comments in your source code.  Most panels in the editor are interactive allowing you to select the source in the text editor that corresponds to the entity you are selecting, whether that is an error, lexer token or parse tree node.
+The GrunWin program features a robust text editor, a list of parser erorrs and tabs for display of lexer tokens, the parse tree and trace events.  The editor window supports a heuristic syntax highlighting system that will attempt to identify and color keywords, literals and comments in your source code.  GrunWin uses a naive token based approach to syntax highlighting, so don't expect anything super fancy.  Most panels in the editor are interactive allowing you to select the source in the text editor that corresponds to the entity you are selecting, whether that is an error, lexer token or parse tree node.
 
 You may drag and drop grammar assemblies or source files onto the text editor to quickly load new grammars or source.  Once a grammar is loaded, GrunWin will monitor the source assembly for changes and automatically reload the grammar as needed.  The tool is designed to allow you leave it open while you work on and recompile your grammar assembly.
 
