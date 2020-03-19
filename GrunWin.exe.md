@@ -6,17 +6,17 @@ The supported command line option flags are as follows:
 
 **--grammar \<grammar name>** = The name of the grammar you wish to load.
 
-**--rule \<rule name>** = The parser rule you wish to load.
+**--rule \<rule name>** = The parser rule you wish to load and parse with.
 
 **--file \<file name>** = The source file you wish to load for parsing.
 
-**--SLL** = Parses the text using Simple LL prediction mode.
+**--SLL** = Turns on Simple LL prediction mode for parsing.
 
-**--diagnostics** = Parses the text using LL exact ambiguous detection prediction mode.  (Note that if you specify this option and the SLL option, SLL will take precedence)
+**--diagnostics** = Turns on LL exact ambiguous detection prediction mode for parsing.  (Note that if you specify this option and the SLL option, SLL will take precedence)
 
 **--encoding \<encoding name>** = Instructs GrunWin to use the specified file encoding when loading the specified input file.  If no input file was specified, this option gets ignored.
 
-**--trace** = Displays a list of trace events, demonstrating the the parser's logic when evaluating the tokens and rules.
+**--trace** = Turns on trace mode, demonstrating the the parser's logic when evaluating the tokens and rules.
 
 **--help** = Displays the usage help message for the tool.
 
